@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="left-half">
+            <div class="logo"><i class="fa-brands fa-spotify"></i></div>
+            <div class="home-icon"><i class="fa-solid fa-house"></i></div>
+
+            <div class="search-bar">
+                <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <input type="text" class="input-box" placeholder="What do you want to play?">
+                <div class="browse"><i class="fa-solid fa-folder-open"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main">
+
+        <!-- BIBLIOTECA -->
+        <div class="main-left-part">
+
+            <div class="library">
+                <p>Sua Biblioteca</p>
+                <div>+</div>
+            </div>
+
+            <div class="box-container">
+                <div class="box">
+                    <h4>Crie sua primeira playlist</h4>
+                    <p>É fácil, vamos te ajudar.</p>
+                    <button>Criar playlist</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- MÚSICAS -->
+        <div class="main-right-part">
+
+            <div class="music-section">
+                <h2>Músicas em alta</h2>
+
+                <div class="songs">
+
+                    <div class="music-card" onclick="tocar(this)">
+                        <img src="./musica1.jpg">
+                        <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Beatriz</div>
+                        <div class="img-description">2ZDinizz</div>
+                    </div>
+
+                    <div class="music-card" onclick="tocar(this)">
+                        <img src="./musica2.webp">
+                        <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Celebridade</div>
+                        <div class="img-description">Orochi</div>
+                    </div>
+
+                    <div class="music-card" onclick="tocar(this)">
+                        <img src="./musica3.jpg">
+                        <div class="music-play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Saudade</div>
+                        <div class="img-description">Luiz Lins</div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ADD MUSIC -->
+            <div class="music-section">
+                <h2>Adicionar Música</h2>
+
+                <div class="form">
+                    <input type="text" id="titulo" placeholder="Nome da música">
+                    <input type="text" id="artista" placeholder="Artista">
+
+                    <select id="imagem">
+                        <option value="./musica1.jpg">musica1</option>
+                        <option value="./musica2.webp">musica2</option>
+                        <option value="./musica3.jpg">musica3</option>
+                        <option value="./musica4.jpg">musica4</option>
+                        <option value="./musica5.jpg">musica5</option>
+                    </select>
+
+                    <button onclick="adicionar()">Adicionar</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- PLAYER -->
+    <div class="player-bar">
+
+        <div class="now-bar">
+            <img src="./musica1.jpg">
+            <div>
+                <div class="img-title-info">Beatriz</div>
+                <div class="img-des-info">2ZDinizz</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
